@@ -1,0 +1,39 @@
+:root {
+  --primary: #000000;
+  --on-primary: #ffffff;
+  --background: #f7f9fb;
+  --on-surface: #191c1e;
+  --on-surface-variant: #44474e;
+  --surface-container-lowest: #ffffff;
+  --surface-container: #eceef0;
+  --surface-container-low: #f2f4f6;
+  --tertiary-fixed: #ffddb8;
+  --on-tertiary-fixed: #2a1700;
+  --outline: #74777f;
+  --outline-variant: #c4c6cf;
+  
+  --font-headline: 'Space Grotesk', sans-serif;
+  --font-body: 'Manrope', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--background);
+  color: var(--on-surface);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
